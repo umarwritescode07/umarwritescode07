@@ -37,7 +37,7 @@
 <td width="50%" valign="top" align="center"><strong>🌐 <a href="https://github.com/AbdullahAhmed2006/NexusGateway">Nexus Gateway</a></strong></td>
 </tr>
 <tr>
-<td width="50%" valign="top">Fully playable chess with no libraries. Legal moves, castling, en passant, promotion, check, checkmate and stalemate.</td>
+<td width="50%" valign="top">Fully playable chess with no libraries. Legal moves, castling, en passant, promotion, check, checkmate and stalemate.<br/><br/><a href="https://umarwritescode07.github.io/chess-game/"><strong>Play it live</strong></a></td>
 <td width="50%" valign="top"><strong>Contributor</strong> on Abdullah Ahmed's team project, an AI chat workspace. My part: token usage tracking and budgets, voice input, prompt revisions with safe retry, and a 500-record human-reviewed routing dataset.</td>
 </tr>
 <tr>
