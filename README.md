@@ -52,15 +52,15 @@
 
 **Languages**
 <br/>
-<img src="https://skillicons.dev/icons?i=ts,js,html,css&theme=dark" alt="TypeScript, JavaScript, HTML, CSS" />
+<img src="https://skillicons.dev/icons?i=ts,js,html,css,py,java,cpp,dart&theme=dark" alt="TypeScript, JavaScript, HTML, CSS, Python, Java, C++, Dart" />
 
-**Frontend & 3D**
+**Frontend, Backend & Frameworks**
 <br/>
-<img src="https://skillicons.dev/icons?i=nextjs,react,tailwind,threejs&theme=dark" alt="Next.js, React, Tailwind CSS, Three.js" />
+<img src="https://skillicons.dev/icons?i=nextjs,react,tailwind,threejs,nodejs,django,flask,fastapi,flutter&theme=dark" alt="Next.js, React, Tailwind CSS, Three.js, Node.js, Django, Flask, FastAPI, Flutter" />
 
-**Backend & Tools**
+**Data & Tools**
 <br/>
-<img src="https://skillicons.dev/icons?i=nodejs,prisma,git,github&theme=dark" alt="Node.js, Prisma, Git, GitHub" />
+<img src="https://skillicons.dev/icons?i=postgres,mysql,prisma,firebase,supabase,docker,git,github&theme=dark" alt="PostgreSQL, MySQL, Prisma, Firebase, Supabase, Docker, Git, GitHub" />
 
 </div>
 
