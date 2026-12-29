@@ -38,7 +38,7 @@
 </tr>
 <tr>
 <td width="50%" valign="top">Fully playable chess with no libraries. Legal moves, castling, en passant, promotion, check, checkmate and stalemate.</td>
-<td width="50%" valign="top"><strong>Contributor</strong> on Abdullah Ahmed's team project, an AI chat workspace. My part: token usage tracking and budgets, voice input, prompt revisions with safe retry, and accessibility.</td>
+<td width="50%" valign="top"><strong>Contributor</strong> on Abdullah Ahmed's team project, an AI chat workspace. My part: token usage tracking and budgets, voice input, prompt revisions with safe retry, and a 500-record human-reviewed routing dataset.</td>
 </tr>
 <tr>
 <td width="50%" valign="top"><code>JavaScript</code> <code>HTML</code> <code>CSS</code></td>
