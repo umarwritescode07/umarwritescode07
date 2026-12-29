@@ -34,15 +34,15 @@
 </tr>
 <tr>
 <td width="50%" valign="top" align="center"><strong>♟️ <a href="https://github.com/umarwritescode07/chess-game">Chess Game</a></strong></td>
-<td width="50%" valign="top" align="center"><strong>🔭 What's Next</strong></td>
+<td width="50%" valign="top" align="center"><strong>🌐 <a href="https://github.com/AbdullahAhmed2006/NexusGateway">Nexus Gateway</a></strong></td>
 </tr>
 <tr>
 <td width="50%" valign="top">Fully playable chess with no libraries. Legal moves, castling, en passant, promotion, check, checkmate and stalemate.</td>
-<td width="50%" valign="top">More work on Orbital Command: real-time telemetry, live data streaming and better performance.</td>
+<td width="50%" valign="top"><strong>Contributor</strong> on Abdullah Ahmed's team project, an AI chat workspace. My part: token usage tracking and budgets, voice input, prompt revisions with safe retry, and accessibility.</td>
 </tr>
 <tr>
 <td width="50%" valign="top"><code>JavaScript</code> <code>HTML</code> <code>CSS</code></td>
-<td width="50%" valign="top"><code>Socket.IO</code> <code>TypeScript</code></td>
+<td width="50%" valign="top"><code>Next.js</code> <code>TypeScript</code> <code>PostgreSQL</code> <code>Supabase</code></td>
 </tr>
 </table>
 
