@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,55:161b22,100:1f3a5f&height=190&section=header&text=Umar%20Abdullah&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full-Stack%20Developer%20%C2%B7%20Next.js%20%C2%B7%203D%20and%20Data%20Visualization&descSize=16&descAlignY=56" alt="Umar Abdullah, Full-Stack Developer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,55:161b22,100:1f3a5f&height=190&section=header&text=Umar%20Abdullah&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full-Stack%20and%20AI%20Developer%20%C2%B7%20Next.js%20%C2%B7%203D%20and%20Data%20Visualization&descSize=16&descAlignY=56" alt="Umar Abdullah, Full-Stack and AI Developer" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=660&lines=Full-Stack+Developer;Building+3D+globes+and+live+dashboards;NASA+Space+Apps+2026" alt="Typing headline" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=660&lines=Full-Stack+Developer;AI+Developer;Building+3D+globes+and+live+dashboards;NASA+Space+Apps+2026" alt="Typing headline" />
 
-💻 Full-Stack Developer &nbsp;·&nbsp; 🌍 3D & Data Visualization &nbsp;·&nbsp; 🛰️ NASA Space Apps 2026 &nbsp;·&nbsp; 🛠️ TypeScript · Next.js · React
+💻 Full-Stack Developer &nbsp;·&nbsp; 🤖 AI Developer &nbsp;·&nbsp; 🌍 3D & Data Visualization &nbsp;·&nbsp; 🛠️ TypeScript · Next.js · React
 
 </div>
 
@@ -12,6 +12,7 @@
 
 ## 🧭 About Me
 
+- I work on **AI products**: token budgets, voice input and a routing dataset for the **Nexus Gateway** chat workspace
 - I build web apps with **TypeScript, React and Next.js**
 - I like projects you can see and play with: **3D globes, live data and browser games**
 - Worked in a team on **Earth Information Jukebox** for **NASA Space Apps 2026**, connecting live NASA data to the app
