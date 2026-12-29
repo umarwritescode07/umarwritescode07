@@ -1,8 +1,10 @@
 <div align="center">
 
-# Umar Abdullah
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,55:161b22,100:1f3a5f&height=190&section=header&text=Umar%20Abdullah&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full-Stack%20Developer%20%C2%B7%20Next.js%20%C2%B7%203D%20and%20Data%20Visualization&descSize=16&descAlignY=56" alt="Umar Abdullah, Full-Stack Developer" width="100%" />
 
-**Full-Stack Developer · TypeScript · Next.js · 3D & Data Visualization**
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=660&lines=Full-Stack+Developer;Building+3D+globes+and+live+dashboards;NASA+Space+Apps+2026" alt="Typing headline" />
+
+💻 Full-Stack Developer &nbsp;·&nbsp; 🌍 3D & Data Visualization &nbsp;·&nbsp; 🛰️ NASA Space Apps 2026 &nbsp;·&nbsp; 🛠️ TypeScript · Next.js · React
 
 </div>
 
@@ -17,68 +19,72 @@
 
 ## 🚀 Featured Work
 
-<table>
+<table width="100%">
 <tr>
-<td width="50%" valign="top">
-
-### 🌍 [Earth Information Jukebox](https://github.com/umarwritescode07/earth-jukebox)
-
-Turns NASA Earth visualizations into live sound in the browser. Team project for NASA Space Apps 2026.
-
-**My part:** API routes for live NASA POWER ocean data and NASA EONET natural events, plus the backend health endpoint.
-
-`Next.js` `TypeScript` `Tone.js` `NASA APIs`
-
-</td>
-<td width="50%" valign="top">
-
-### 🛰️ [Orbital Command](https://github.com/umarwritescode07/orbital-command)
-
-A mission control dashboard for satellites, with a 3D globe, orbit paths, telemetry charts, debris tracking and user accounts. In active development.
-
-`Next.js` `TypeScript` `Three.js` `Prisma` `Socket.IO`
-
-</td>
+<td width="50%" valign="top" align="center"><strong>🌍 <a href="https://github.com/umarwritescode07/earth-jukebox">Earth Information Jukebox</a></strong></td>
+<td width="50%" valign="top" align="center"><strong>🛰️ <a href="https://github.com/umarwritescode07/orbital-command">Orbital Command</a></strong></td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-
-### ♟️ [Chess Game](https://github.com/umarwritescode07/chess-game)
-
-A fully playable chess game with no libraries. Handles legal moves, castling, en passant, promotion, check, checkmate and stalemate.
-
-`JavaScript` `HTML` `CSS`
-
-</td>
-<td width="50%" valign="top">
-
-### 🔭 What's next
-
-More work on Orbital Command: real-time telemetry, live data streaming and better performance.
-
-</td>
+<td width="50%" valign="top">Turns NASA Earth visualizations into live sound in the browser. Team project for NASA Space Apps 2026. My part: live NASA POWER and EONET data routes, plus the backend health endpoint.</td>
+<td width="50%" valign="top">Mission control dashboard for satellites, with a 3D globe, orbit paths, telemetry charts, debris tracking and user accounts. In active development.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><code>Next.js</code> <code>TypeScript</code> <code>Tone.js</code> <code>NASA APIs</code></td>
+<td width="50%" valign="top"><code>Next.js</code> <code>TypeScript</code> <code>Three.js</code> <code>Prisma</code></td>
+</tr>
+<tr>
+<td width="50%" valign="top" align="center"><strong>♟️ <a href="https://github.com/umarwritescode07/chess-game">Chess Game</a></strong></td>
+<td width="50%" valign="top" align="center"><strong>🔭 What's Next</strong></td>
+</tr>
+<tr>
+<td width="50%" valign="top">Fully playable chess with no libraries. Legal moves, castling, en passant, promotion, check, checkmate and stalemate.</td>
+<td width="50%" valign="top">More work on Orbital Command: real-time telemetry, live data streaming and better performance.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><code>JavaScript</code> <code>HTML</code> <code>CSS</code></td>
+<td width="50%" valign="top"><code>Socket.IO</code> <code>TypeScript</code></td>
 </tr>
 </table>
 
 ## 🧰 Tech Stack
 
-**Languages**
+<div align="center">
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logoColor=white)
+**Languages**
+<br/>
+<img src="https://skillicons.dev/icons?i=ts,js,html,css&theme=dark" alt="TypeScript, JavaScript, HTML, CSS" />
 
 **Frontend & 3D**
-
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Three.js](https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white)
+<br/>
+<img src="https://skillicons.dev/icons?i=nextjs,react,tailwind,threejs&theme=dark" alt="Next.js, React, Tailwind CSS, Three.js" />
 
 **Backend & Tools**
+<br/>
+<img src="https://skillicons.dev/icons?i=nodejs,prisma,git,github&theme=dark" alt="Node.js, Prisma, Git, GitHub" />
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
-![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?style=for-the-badge&logo=socketdotio&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+</div>
+
+## 📊 GitHub Activity
+
+<div align="center">
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=umarwritescode07&theme=tokyonight" alt="Profile details" width="100%" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=umarwritescode07&theme=tokyonight" alt="GitHub stats" height="165" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=umarwritescode07&theme=tokyonight" alt="Top languages" height="165" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=umarwritescode07&theme=tokyo-night&hide_border=true&area=true" alt="Contribution activity graph" width="100%" />
+
+<img src="https://raw.githubusercontent.com/umarwritescode07/umarwritescode07/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake" width="100%" />
+
+</div>
+
+---
+
+<div align="center">
+
+*build it, ship it, play with it*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f3a5f,55:161b22,100:0d1117&height=110&section=footer" alt="Footer banner" width="100%" />
+
+</div>
